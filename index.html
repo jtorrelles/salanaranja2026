@@ -3,82 +3,99 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sala de 3 - Información Inicio de Ciclo</title>
+<title>Sala de 3 | Inicio de Ciclo</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
 
 <style>
-    body {
-        margin: 0;
-        font-family: 'Poppins', sans-serif;
-        background: linear-gradient(135deg, #fdfbfb, #ebedee);
-        color: #333;
-    }
+* {
+    box-sizing: border-box;
+}
 
-    header {
-        background: linear-gradient(135deg, #ffd166, #f4978e);
-        padding: 40px 20px;
-        text-align: center;
-        color: white;
-    }
+body {
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+    background: #f7f9fc;
+    color: #333;
+}
 
+header {
+    background: linear-gradient(135deg, #ffd166, #ef476f);
+    color: white;
+    padding: 70px 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+header p {
+    margin-top: 15px;
+    font-size: 1.1rem;
+    opacity: 0.95;
+}
+
+.section {
+    max-width: 1100px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
+
+.section h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 1.8rem;
+    color: #ef476f;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+}
+
+.card h3 {
+    margin-top: 0;
+    color: #118ab2;
+}
+
+ul {
+    padding-left: 18px;
+    line-height: 1.6;
+}
+
+.highlight {
+    font-weight: 600;
+    color: #ef476f;
+}
+
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 60px;
+}
+
+@media(max-width: 600px){
     header h1 {
-        margin: 0;
-        font-size: 2.2rem;
+        font-size: 1.9rem;
     }
-
-    header p {
-        margin-top: 10px;
-        font-size: 1rem;
-    }
-
-    .container {
-        max-width: 900px;
-        margin: 40px auto;
-        padding: 0 20px;
-    }
-
-    .card {
-        background: white;
-        padding: 25px;
-        border-radius: 15px;
-        margin-bottom: 25px;
-        box-shadow: 0 8px 20px rgba(0,0,0,0.08);
-        transition: transform 0.2s ease;
-    }
-
-    .card:hover {
-        transform: translateY(-4px);
-    }
-
-    h2 {
-        margin-top: 0;
-        color: #ef476f;
-        font-size: 1.3rem;
-    }
-
-    ul {
-        padding-left: 20px;
-        line-height: 1.6;
-    }
-
-    footer {
-        text-align: center;
-        padding: 30px;
-        font-size: 0.9rem;
-        color: #777;
-    }
-
-    .highlight {
-        font-weight: 600;
-        color: #118ab2;
-    }
-
-    @media (max-width: 600px) {
-        header h1 {
-            font-size: 1.6rem;
-        }
-    }
+}
 </style>
 </head>
 
@@ -86,74 +103,169 @@
 
 <header>
     <h1>🌈 Sala de 3</h1>
-    <p>Información Importante – Inicio de Ciclo</p>
+    <p>Información Completa – Inicio de Ciclo 2026</p>
 </header>
 
-<div class="container">
-
-    <div class="card">
-        <h2>🧸 Período de Adaptación</h2>
-        <ul>
-            <li>Comienza <span class="highlight">Miércoles 11 y Jueves 12</span></li>
-            <li>Puede traer objeto de apego pequeño</li>
-            <li>Chupete / mamadera permitidos al inicio</li>
-            <li>Prioridad: seguridad emocional</li>
-        </ul>
+<section class="section">
+    <h2>🧸 Período de Adaptación</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Inicio</h3>
+            <ul>
+                <li>Comienza <span class="highlight">Miércoles 11 y Jueves 12</span></li>
+                <li>Proceso gradual y respetuoso</li>
+                <li>No comparar con años anteriores</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>Objetos de Apego</h3>
+            <ul>
+                <li>Pueden traer objeto pequeño</li>
+                <li>No enviar el favorito irremplazable</li>
+                <li>Ayuda en la despedida</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>Chupete / Mamadera</h3>
+            <ul>
+                <li>Permitidos durante adaptación</li>
+                <li>Luego se trabajará progresivamente</li>
+                <li>No es momento de “batallas”</li>
+            </ul>
+        </div>
     </div>
+</section>
 
-    <div class="card">
-        <h2>📧 Comunicación</h2>
-        <ul>
-            <li>Cada niño tiene mail institucional</li>
-            <li>Se utiliza para avisos, proyectos y fotos</li>
-            <li>Se lee hasta 11:00 hs y de 13:00 a 15:30 hs</li>
-            <li>Urgencias → llamar al colegio</li>
-        </ul>
+<section class="section">
+    <h2>📧 Comunicación y Horarios</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Mail Institucional</h3>
+            <ul>
+                <li>Cada niño tiene mail propio</li>
+                <li>Canal oficial para avisos y proyectos</li>
+                <li>Se envían fotos e información general</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>Lectura de Mails</h3>
+            <ul>
+                <li>Hasta 11:00 hs</li>
+                <li>De 13:00 a 15:30 hs</li>
+                <li>Urgencias → llamar al colegio</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>Horario de Entrada</h3>
+            <ul>
+                <li>7:50 a 8:05 hs</li>
+                <li>Luego ingresar por administración</li>
+                <li>Se fomenta puntualidad</li>
+            </ul>
+        </div>
     </div>
+</section>
 
-    <div class="card">
-        <h2>🎒 Mochila y Autonomía</h2>
-        <ul>
-            <li>Mochila tamaño adecuado y fácil de manipular</li>
-            <li>Todo con nombre visible</li>
-            <li>Muda completa en bolsa cerrada</li>
-            <li>3 pañales si usa</li>
-            <li>Toalla y vaso/botella con nombre</li>
-        </ul>
+<section class="section">
+    <h2>🎒 Mochila y Autonomía</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Requisitos</h3>
+            <ul>
+                <li>Mochila manipulable por el niño</li>
+                <li>Tamaño adecuado</li>
+                <li>Todo con nombre visible</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>Debe Contener</h3>
+            <ul>
+                <li>Muda completa en bolsa cerrada</li>
+                <li>3 pañales (si usa)</li>
+                <li>Toalla y vaso/botella</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>Objetivo Pedagógico</h3>
+            <ul>
+                <li>Fomentar autonomía diaria</li>
+                <li>Rutinas claras</li>
+                <li>Responsabilidad progresiva</li>
+            </ul>
+        </div>
     </div>
+</section>
 
-    <div class="card">
-        <h2>🍱 Vianda y Comedor</h2>
-        <ul>
-            <li>Almuerzo 11:35 hs aprox.</li>
-            <li>Si va a comedor → avisar la familia</li>
-            <li>Separar snack (mochila) y almuerzo (vianda)</li>
-            <li>Cubiertos sin cuchillo</li>
-        </ul>
+<section class="section">
+    <h2>🍱 Vianda, Comedor y Descanso</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Almuerzo</h3>
+            <ul>
+                <li>11:35 hs aprox.</li>
+                <li>Separar snack y almuerzo</li>
+                <li>Cubiertos sin cuchillo</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>Comedor</h3>
+            <ul>
+                <li>La familia debe avisar</li>
+                <li>Docentes no pueden pedir comida</li>
+                <li>Puede enviarse botella adicional</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>Descanso</h3>
+            <ul>
+                <li>Después del almuerzo</li>
+                <li>Aprox. 1 hora</li>
+                <li>Adaptación progresiva al sueño escolar</li>
+            </ul>
+        </div>
     </div>
+</section>
 
-    <div class="card">
-        <h2>🚻 Control de Esfínteres</h2>
-        <ul>
-            <li>Irán al baño en grupo al inicio</li>
-            <li>Puede haber accidentes (normal)</li>
-            <li>Enviar ropa interior extra</li>
-        </ul>
+<section class="section">
+    <h2>🚻 Control de Esfínteres</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Proceso Inicial</h3>
+            <ul>
+                <li>Irán al baño en grupo</li>
+                <li>Puede haber accidentes</li>
+                <li>Es parte del proceso</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>Importante</h3>
+            <ul>
+                <li>Enviar ropa interior extra</li>
+                <li>No generar presión</li>
+                <li>Trabajo conjunto familia–escuela</li>
+            </ul>
+        </div>
     </div>
+</section>
 
-    <div class="card">
-        <h2>🎂 Cumpleaños</h2>
-        <ul>
-            <li>Se celebran solo con niños y docentes</li>
-            <li>Torta sencilla</li>
-            <li>Sin souvenirs</li>
-        </ul>
+<section class="section">
+    <h2>📂 Documentación</h2>
+    <div class="grid">
+        <div class="card">
+            <ul>
+                <li>Autorización anual de retiro</li>
+                <li>Autorización cambio de ropa</li>
+                <li>Préstamo de ropa interior</li>
+                <li>Fotos familiares</li>
+                <li>Entrevistas iniciales</li>
+            </ul>
+        </div>
     </div>
-
-</div>
+</section>
 
 <footer>
-    💛 Acompañamos juntos este nuevo comienzo
+    💛 Autonomía • Seguridad Emocional • Trabajo en Equipo 💛<br><br>
+    Sala de 3 – Ciclo 2026
 </footer>
 
 </body>
